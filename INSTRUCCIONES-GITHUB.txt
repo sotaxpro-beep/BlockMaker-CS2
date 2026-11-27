@@ -1,0 +1,5 @@
+1. Crea un repositorio vacio en GitHub.
+2. Sube el CONTENIDO de blockmaker-main (que .github y src queden en la raiz). La carpeta .github es oculta: asegurate de subirla.
+3. Actions > "Build BlockMaker CS2" > Run workflow.
+4. Si termina en verde, descarga el artifact "BlockMaker-CS2-Linux-build".
+5. Si falla, copiame el log.
